@@ -17,7 +17,7 @@ For a more technical introduction to Mintlayer, visit [our docs](https://docs.mi
 
 ## Security Issues
 
-If you find an issue related to the security of Mintlayer, please contact us at security@mintlayer.org so we can address the issue. Mintlayer has a [bug bounty program](https://www.mintlayer.org/bug-bounties), so if your security issue is valid, you are eligible for a reward paid in MLT. Do not disclose the security issue publicly until the core Mintlayer team has agreed the issue can be disclosed. See [SECURITY.md](https://github.com/mintlayer/mintlayer-core/blob/master/SECURITY.md) for more info.
+If you find an issue related to the security of Mintlayer, please contact us at security@mintlayer.org so we can address the issue. Mintlayer has a [bug bounty program](https://www.mintlayer.org/bug-bounties), so if your security issue is valid, you are eligible for a reward paid in ML. Do not disclose the security issue publicly until the core Mintlayer team has agreed the issue can be disclosed. See [SECURITY.md](https://github.com/mintlayer/mintlayer-core/blob/master/SECURITY.md) for more info.
 
 ## Bug Reporting
 
