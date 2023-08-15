@@ -73,14 +73,6 @@ If you're not up for running your own staking pool but still want to earn reward
 
     Make sure to provide the necessary parameters, like the destination address.
 
-### Wrapping Up Delegation:
-
-Delegating offers a hands-off way to participate in staking. Ensure you always monitor your delegated tokens and keep abreast of any changes in the staking pool's performance. Remember, you always have the freedom to withdraw or move your tokens, ensuring flexibility and control.
-
----
-
-**Tip**: Stay active in Mintlayer's community channels. It's a wonderful way to get insights on top-performing staking pools and learn best practices from seasoned stakers.
-
 
 ## Wrapping Up
 
