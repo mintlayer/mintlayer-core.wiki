@@ -34,17 +34,53 @@ For those who possess a robust amount of TML tokens and the technical prowess to
 
     - **`<POOL_ID>`**: The unique ID of your staking pool. Make sure you have this ID handy.
 
-### 2. Delegating TML Tokens to a Staking Pool
 
-If running a pool isn't up your alley, fret not! You can still participate by delegating your tokens to an existing staking pool. Here's the best part: This method is **trustless**.
+## Delegating TML Tokens to a Staking Pool
 
-#### Key Features:
+If you're not up for running your own staking pool but still want to earn rewards from staking, delegating your tokens is an excellent choice. The process is trustless, giving you peace of mind knowing you can always retrieve your tokens without the pool manager's consent.
 
-- **Security**: Even after delegating, you retain control over your tokens. You can withdraw them from the pool anytime, without needing the pool manager's approval.
+### Steps to Delegate Your Tokens:
 
-- **Risks**: While your tokens remain in your control, remember that the reward hinges on the pool's operation. If the pool falters or doesn't function correctly, your reward might take a hit.
+1. **Discover Available Delegations**: Before you start, get a grasp of the available delegations and their balances. Use the `listdelegationids` command:
 
-(We'll detail the delegation process in another section.)
+    ```bash
+    listdelegationids
+    ```
+
+    This command displays available delegation IDs alongside their respective balances.
+
+2. **Create a New Delegation**: Before you can delegate for staking, you need to have a delegation. This step helps in that:
+
+    ```bash
+    createdelegation
+    ```
+
+    Following this command, Mintlayer Wallet will provide you with a unique delegation ID. Keep this ID safe; you'll need it in subsequent steps.
+
+3. **Delegate for Staking**: With your delegation created, you can now delegate your tokens for staking:
+
+    ```bash
+    delegatestaking
+    ```
+
+    Remember, while your tokens are safe and under your control, the staking reward is contingent on the pool's proper operation.
+
+4. **Retrieve Tokens from Delegation**: If you ever need to pull your tokens from a delegation and send them to a specific address, use the following command:
+
+    ```bash
+    sendfromdelegationtoaddress
+    ```
+
+    Make sure to provide the necessary parameters, like the destination address.
+
+### Wrapping Up Delegation:
+
+Delegating offers a hands-off way to participate in staking. Ensure you always monitor your delegated tokens and keep abreast of any changes in the staking pool's performance. Remember, you always have the freedom to withdraw or move your tokens, ensuring flexibility and control.
+
+---
+
+**Tip**: Stay active in Mintlayer's community channels. It's a wonderful way to get insights on top-performing staking pools and learn best practices from seasoned stakers.
+
 
 ## Wrapping Up
 
