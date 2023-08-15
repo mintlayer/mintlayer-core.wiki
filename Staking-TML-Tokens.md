@@ -1,5 +1,3 @@
-# Staking TML Tokens
-
 Staking with Mintlayer offers you two prominent paths. Whether you want to be at the helm of managing a staking pool or prefer to delegate your tokens to an expertly managed pool, we have you covered. Dive into this guide to learn both methods.
 
 ## Two Ways to Stake TML Tokens
