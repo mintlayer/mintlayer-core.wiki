@@ -14,7 +14,7 @@ For those who possess a robust amount of TML tokens and the technical prowess to
 
 #### Steps to Create a Staking Pool:
 
-1. **Execute `createstakepool` Command**: This command initiates your staking pool. We discussed its details earlier, but here's a quick recap:
+1. **Execute [createstakepool](/mintlayer/mintlayer-core/-/wikis/createstakepool-Command-Guide) Command**: This command initiates your staking pool. We discussed its details earlier, but here's a quick recap:
 
     ```bash
     createstakepool <AMOUNT> <COST_PER_BLOCK> <MARGIN_RATIO_PER_THOUSAND> [DECOMMISSION_KEY]
