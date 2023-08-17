@@ -12,6 +12,8 @@ For those who possess a robust amount of TML tokens and the technical prowess to
   
 - **Always-On Machine**: You're not just managing your tokens. You're providing a service to others. Ensure your computer remains online 24/7 to keep the staking pool operational.
 
+NOTE: Staking enables your **wallet** to attempt block production. When a valid block is found, it's propagated across the network, and rewards are distributed to stakers from blocks included in the blockchain. Generating a valid block doesn't consume energy as in a Proof Of Work consensus system like Bitcoin. However, it requires the wallet to sign the block. This means the **wallet must be online and connected to your node for staking to function**.
+
 #### Steps to Create a Staking Pool:
 
 1. **Execute [createstakepool](/mintlayer/mintlayer-core/-/wikis/createstakepool-Command-Guide) Command**: This command initiates your staking pool. We discussed its details earlier, but here's a quick recap:
