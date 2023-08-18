@@ -1,5 +1,3 @@
-# Installing Mintlayer
-
 Mintlayer offers multiple methods for installation and ways to run it. This guide provides a brief overview of each method.
 
 ## Installation Methods
