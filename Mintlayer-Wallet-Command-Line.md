@@ -11,7 +11,7 @@
 
 ## Wallet Management
 
-- `createwallet`: Create a new wallet
+- [createwallet](createstakepool-Command-Guide): Create a new wallet
 - `openwallet`: Open an existing wallet
 - `closewallet`: Close the wallet file
 - `encryptprivatekeys`: Encrypts the private keys with a new password (wallet must be unlocked)
