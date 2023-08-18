@@ -103,6 +103,34 @@ Wallet> stakepoolbalance tpool12udk7skuzl3u5msdq4zx3n0wyc3ahp5ejnzh7a59ylvzl39el
 41000
 ```
 
+## Decommission and withdraw tokens from the pool 
+
+While you can't reduce the pledge from a staking pool without fully decommissioning the pool, you can always withdraw tokens from a delegation. However, it's important to note that both operations come with a locking period. This means **tokens will be locked for 2,000 blocks, which is roughly equivalent to 3 days, following the operation**.
+
+### How to withdraw tokens from a delegation
+
+The `sendfromdelegationtoaddress` function facilitates the transfer of tokens directly from a user's delegation to a specified address. The command requires three parameters: the recipient's address, the amount of tokens to be transferred, and the unique identifier of the delegation, denoted as DELEGATION_ID.
+
+### Example:
+```
+Wallet> sendfromdelegationtoaddress tmt1q9p6q46...jg3kfvx0llpu 1000 tdelg14xnrh2...c75vk3mhssuq6ux2
+Success. The transaction was broadcast to the network
+```
+
+### Decommission a staking pool
+
+When decommissioning a staking pool the pledge tokens are sent back to your wallet. Use the command `decommissionstakepool`.
+
+```
+Wallet> decommissionstakepool tpool1uhkpnrxqydvypxl58xg4dtckakfyt4lxm3cqzeh4vw77qyacn73qwsmyp8
+The transaction was submitted successfully
+Wallet> listpoolids
+[]
+Wallet> getbalance locked
+Coins amount: 40000
+```
+
+
 ## Wrapping Up
 
 Whether you're starting a staking pool or riding the wave by delegating, Mintlayer offers a seamless staking experience. As with all investments and blockchain operations, always stay informed and updated. Happy staking!
