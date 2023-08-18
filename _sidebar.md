@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Installing Mintlayer](Installing-Mintlayer)
     * [Install from Source](Install-from-source)
+    * [Install from Source on Windows](Install-from-source-on-Windows)
     * [Install from Docker](Install-from-docker)
     * [Install from Binaries](Install-from-binaries)
 * [Node Daemon Options](Node-Daemon-Options-Guide)
