@@ -109,7 +109,7 @@ While you can't reduce the pledge from a staking pool without fully decommission
 
 ### How to withdraw tokens from a delegation
 
-The `sendfromdelegationtoaddress` function facilitates the transfer of tokens directly from a user's delegation to a specified address. The command requires three parameters: the recipient's address, the amount of tokens to be transferred, and the unique identifier of the delegation, denoted as DELEGATION_ID.
+The [sendfromdelegationtoaddress](sendfromdelegationtoaddress-Command-Manual) function facilitates the transfer of tokens directly from a user's delegation to a specified address. The command requires three parameters: the recipient's address, the amount of tokens to be transferred, and the unique identifier of the delegation, denoted as DELEGATION_ID.
 
 ### Example:
 ```
