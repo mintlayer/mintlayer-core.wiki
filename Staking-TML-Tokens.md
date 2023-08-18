@@ -22,6 +22,8 @@ NOTE: Staking enables your **wallet** to attempt block production. When a valid 
     createstakepool <AMOUNT> <COST_PER_BLOCK> <MARGIN_RATIO_PER_THOUSAND> [DECOMMISSION_KEY]
     ```
 
+the initial amount of a pool is called _pledge_, and is immediately removed from your balance. 
+
 2. **Kick-off Staking with `startstaking`**: After setting up your pool, you need to get it going. The `startstaking` command does just that.
 
 3. **Monitor with `stakepoolbalance`**: Keep an eye on your staking pool's balance. Here's how:
@@ -34,6 +36,19 @@ NOTE: Staking enables your **wallet** to attempt block production. When a valid 
 
     - **`<POOL_ID>`**: The unique ID of your staking pool. Make sure you have this ID handy.
 
+### Example
+
+```
+Wallet> createstakepool 40000 5 0.01
+The transaction was submitted successfully
+Wallet> listpoolids
+[Pool Id: tpool12udk7skuzl3u5msdq4zx3n0wyc3ahp5ejnzh7a59ylvzl39elqcs5zpc5e, Balance: 40000, Creation Block heigh: 16170, timestamp: 1692347114]
+Wallet> stakepoolbalance tpool12udk7skuzl3u5msdq4zx3n0wyc3ahp5ejnzh7a59ylvzl39elqcs5zpc5e
+40000
+Wallet> startstaking
+[2023-08-18T08:24:04Z INFO  wallet_controller] Start staking, account_index: 0
+Success
+```
 
 ## Delegating TML Tokens to a Staking Pool
 
