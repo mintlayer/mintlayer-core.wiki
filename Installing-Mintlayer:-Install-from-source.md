@@ -1,5 +1,3 @@
-# Install from Source
-
 Installing Mintlayer from source allows you to access the latest features and updates directly from the repository. Follow the steps below to compile and install Mintlayer from source.
 
 ## Prerequisites
