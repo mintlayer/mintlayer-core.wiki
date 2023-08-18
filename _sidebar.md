@@ -1,6 +1,8 @@
 * [Home](Home)
 * [Installing Mintlayer](Installing-Mintlayer)
     * [Install from Source](Installing-Mintlayer:-Install-from-source.md)
+    * [Install from Docker](Installing-Mintlayer:-Install-from-docker.md)
+    * [Install from Binaries](Installing-Mintlayer:-Install-from-binaries.md)
 * [Staking TML Tokens](Staking-TML-Tokens)
 * [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
     * [createstakepool](createstakepool-Command-Guide)
