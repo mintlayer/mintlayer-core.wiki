@@ -49,6 +49,7 @@ Wallet> startstaking
 [2023-08-18T08:24:04Z INFO  wallet_controller] Start staking, account_index: 0
 Success
 ```
+NOTE: **Remember not to close your wallet or disconnect it from the node**, or you won't be able to generate new blocks.
 
 ## Delegating TML Tokens to a Staking Pool
 
