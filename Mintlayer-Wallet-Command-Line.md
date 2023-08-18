@@ -55,7 +55,7 @@
 - `listdelegationids`: List available delegation IDs and their balances
 - `createdelegation`: Create a new delegation
 - `delegatestaking`: Delegate for staking
-- `sendfromdelegationtoaddress`: Send from delegation to a specific address
+- [sendfromdelegationtoaddress](sendfromdelegationtoaddress-Command-Manual): Send from delegation to a specific address
 - `createstakepool`: Create a stake pool
 - `decommissionstakepool`: Decommission a stake pool
 
