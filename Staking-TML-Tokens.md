@@ -98,7 +98,7 @@ Wallet> delegatestaking 1000 tdelg1c3hxuzwmwc9yu2syyd8f699sj8t5tz78cmxya4snz9l7m
 Success, the delegation staking transaction was broadcast to the network
 [.. after a few minutes .. ]
 Wallet> listdelegationids
-[Delegation Id: tdelg14xnrh2u9aers8kwgphttkg9zjgdv8fphf9d5m34c6dc75vk3mhssuq6ux2, Balance: 979.99999999638, Delegation Id: tdelg1c3hxuzwmwc9yu2syyd8f699sj8t5tz78cmxya4snz9l7ml8yjesstw0cuk, Balance: 1000]
+[Delegation Id: tdelg1c3hxuzwmwc9yu2syyd8f699sj8t5tz78cmxya4snz9l7ml8yjesstw0cuk, Balance: 1000]
 Wallet> stakepoolbalance tpool12udk7skuzl3u5msdq4zx3n0wyc3ahp5ejnzh7a59ylvzl39elqcs5zpc5e
 41000
 ```
