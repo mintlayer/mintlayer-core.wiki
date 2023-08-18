@@ -33,6 +33,9 @@ Installing Mintlayer from source allows you to access the latest features and up
    cargo build --release
    ```
 
+NOTE: By using the `--release` flag, you are building the binaries optimized for production release. Alternatively, you can omit this flag for a faster build.
+
+
 4. **Run Mintlayer Node**
 
    After successful compilation, you can run Mintlayer:
@@ -44,6 +47,7 @@ Installing Mintlayer from source allows you to access the latest features and up
 5. **Open a new terminal and run the Wallet**
 
    ```bash
+    cd mintlayer-core
    ./target/release/wallet-cli
    ```
 
