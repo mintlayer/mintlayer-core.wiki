@@ -33,7 +33,8 @@ Installing Mintlayer from source allows you to access the latest features and up
    cargo build --release
    ```
 
-NOTE: By using the `--release` flag, you are building the binaries optimized for production release. Alternatively, you can omit this flag for a faster build.
+   NOTE: By using the `--release` flag, you are building the binaries optimized for production 
+   release. Alternatively, you can omit this flag for a faster build.
 
 
 4. **Run Mintlayer Node**
