@@ -5,6 +5,7 @@
     * [Install from Docker](Install-from-docker)
     * [Install from Binaries](Install-from-binaries)
 * [Node Daemon Options](Node-Daemon-Options-Guide)
+* [Wallet CLI Options](Mintlayer-Command-Line-Options)
 * [Staking TML Tokens](Staking-TML-Tokens)
 * [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
     * [createstakepool](createstakepool-Command-Guide)
