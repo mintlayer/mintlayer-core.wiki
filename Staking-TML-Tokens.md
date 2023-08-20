@@ -55,9 +55,9 @@ NOTE: **Remember not to close your wallet or disconnect it from the node**, or y
 
 If you're not up for running your own staking pool but still want to earn rewards from staking, delegating your tokens is an excellent choice. The process is trustless, giving you peace of mind knowing you can always retrieve your tokens without the pool manager's consent.
 
-### Steps to Delegate Your Tokens:
+NOTE: You can use delegation to increase your own pool's size or to stake your tokens to someone else's pool.
 
-You can use delegation to increase your own pool's size or to stake your tokens to someone else's pool.
+### Steps to Delegate Your Tokens:
 
 1. **Create a New Delegation**: Before you can delegate for staking, you need to have a delegation. This step helps in that:
 
