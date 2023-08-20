@@ -1,5 +1,3 @@
-# Mintlayer Command Line Options Guide
-
 The `wallet-cli` command provides a variety of options to customize its behavior. This guide provides a brief overview of each option.
 
 ## Usage
