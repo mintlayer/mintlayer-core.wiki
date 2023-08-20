@@ -57,26 +57,28 @@ If you're not up for running your own staking pool but still want to earn reward
 
 ### Steps to Delegate Your Tokens:
 
-1. **Discover Available Delegations**: Before you start, get a grasp of the available delegations and their balances. Use the `listdelegationids` command:
+You can use delegation to increase your own pool's size or to stake your tokens to someone else's pool.
+
+1. **Create a New Delegation**: Before you can delegate for staking, you need to have a delegation. This step helps in that:
 
     ```bash
-    listdelegationids
-    ```
-
-    This command displays available delegation IDs alongside their respective balances.
-
-2. **Create a New Delegation**: Before you can delegate for staking, you need to have a delegation. This step helps in that:
-
-    ```bash
-    createdelegation
+    createdelegation <ADDRESS> <POOL_ID>
     ```
 
     Following this command, Mintlayer Wallet will provide you with a unique delegation ID. Keep this ID safe; you'll need it in subsequent steps.
 
+2. **Discover Available Delegations**: List the delegations you have created:
+
+    ```bash
+    listdelegationids 
+    ```
+
+    This command displays available delegation IDs alongside their respective balances.
+
 3. **Delegate for Staking**: With your delegation created, you can now delegate your tokens for staking:
 
     ```bash
-    delegatestaking
+    delegatestaking <AMOUNT> <DELEGATION_ID>
     ```
 
     Remember, while your tokens are safe and under your control, the staking reward is contingent on the pool's proper operation.
@@ -84,7 +86,7 @@ If you're not up for running your own staking pool but still want to earn reward
 4. **Retrieve Tokens from Delegation**: If you ever need to pull your tokens from a delegation and send them to a specific address, use the following command:
 
     ```bash
-    sendfromdelegationtoaddress
+    sendfromdelegationtoaddress <ADDRESS> <AMOUNT> <DELEGATION_ID>
     ```
 
     Make sure to provide the necessary parameters, like the destination address.
@@ -93,7 +95,7 @@ If you're not up for running your own staking pool but still want to earn reward
 ```
 Wallet> newaddress
 tmt1q80n8emgq9d92dgwahgmg2efuy4krljwv5qkfrjg
-Wallet> createdelegation tmt1q80n8emgq9d92dgwahgmg2efuy4krljwv5qkfrjg tpool12udk7skuzl3u5msdq4zx3n0wyc3ahp5ejnzh7a59ylvzl39elqcs5zpc5e
+Wallet> createdelegation tmt1q80n8em...uy4krljwv5qkfrjg tpool12ud...3ahp5ejnzh7a59ylvzl39elqcs5zpc5e
 Success, the creation of delegation transaction was broadcast to the network. Delegation id: tdelg1c3hxuzwmwc9yu2syyd8f699sj8t5tz78cmxya4snz9l7ml8yjesstw0cuk
 Wallet> delegatestaking 1000 tdelg1c3hxuzwmwc9yu2syyd8f699sj8t5tz78cmxya4snz9l7ml8yjesstw0cuk
 Success, the delegation staking transaction was broadcast to the network
