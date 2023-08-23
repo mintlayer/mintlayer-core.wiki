@@ -64,7 +64,8 @@ NOTE: You can use delegation to increase your own pool's size or to stake your t
     ```bash
     createdelegation <ADDRESS> <POOL_ID>
     ```
-
+    `<ADDRESS>` is the owner of the delegation, who can sign transactions to move money out of it, or _unstake_.
+    `<POOL_ID>` is the ID of the pool you want to delegate the token to.
     Following this command, Mintlayer Wallet will provide you with a unique delegation ID. Keep this ID safe; you'll need it in subsequent steps.
 
 2. **Discover Available Delegations**: List the delegations you have created:
