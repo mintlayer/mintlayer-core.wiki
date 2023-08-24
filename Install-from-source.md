@@ -22,7 +22,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    ```bash
    cd mintlayer-core
    ```
-   # Checkout the latest tag (optional)
+   **Checkout the latest tag (optional)**
 
    We use tags to mark stable releases. If you prefer to encounter fewer issues, consider checking out the most recent tag. 
    To view the list of tags, use:
@@ -44,7 +44,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    ```
 
 
-3. **Compile the Source**
+2. **Compile the Source**
 
    Use Cargo to compile the source files:
 
@@ -56,7 +56,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    release. Alternatively, you can omit this flag for a faster build.
 
 
-4. **Run Mintlayer Node**
+3. **Run Mintlayer Node**
 
    After successful compilation, you can run Mintlayer:
 
@@ -64,7 +64,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    ./target/release/node-daemon
    ```
 
-5. **Open a new terminal and run the Wallet**
+4. **Open a new terminal and run the Wallet**
 
    ```bash
     cd mintlayer-core
