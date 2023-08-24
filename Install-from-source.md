@@ -34,7 +34,8 @@ Installing Mintlayer from source allows you to access the latest features and up
    This command will display all the tags, for example:
 
    ```
-   e7e969e303561141c239729f904843cc78137787 refs/tags/v0.1.1
+   9ecfeff0101bb37410d01f709107a08e4c32db93 refs/tags/v0.1.0
+   f7c7d310d3d3b7f8ab33cc062ba56f76b05d81c0 refs/tags/v0.1.1   
    ```
 
    To switch to the latest one, use:
