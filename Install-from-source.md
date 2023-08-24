@@ -7,7 +7,7 @@ Installing Mintlayer from source allows you to access the latest features and up
 
 ## Steps for Linux/Osx
 
-1. **Clone the Repository**
+1. **Setup the Repository**
 
    First, clone the Mintlayer repository to your local machine:
 
@@ -15,13 +15,34 @@ Installing Mintlayer from source allows you to access the latest features and up
    git clone http://git.mintlayer.org/mintlayer/mintlayer-core.git
    ```
 
-2. **Navigate to the Directory**
+   **Navigate to the Directory**
 
    Change your current directory to the cloned repository:
 
    ```bash
    cd mintlayer-core
    ```
+   # Checkout the latest tag (optional)
+
+   We use tags to mark stable releases. If you prefer to encounter fewer issues, consider checking out the most recent tag. 
+   To view the list of tags, use:
+
+   ```
+   git show-ref --tags
+   ```
+
+   This command will display all the tags, for example:
+
+   ```
+   e7e969e303561141c239729f904843cc78137787 refs/tags/v0.1.1
+   ```
+
+   To switch to the latest one, use:
+
+   ```
+   git checkout tags/v0.1.1
+   ```
+
 
 3. **Compile the Source**
 
