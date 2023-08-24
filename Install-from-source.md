@@ -71,6 +71,9 @@ Installing Mintlayer from source allows you to access the latest features and up
    ./target/release/wallet-cli
    ```
 
+
+NOTES: `node-daemon` is not very verbose, if you want to read what's the node is doing you can increase the log level, you can use the `RUST_LOG=info` environment variable.
+
 ## Conclusion
 
 You've now successfully installed Mintlayer from source. For more configurations and advanced usage, refer to the official Mintlayer documentation.
