@@ -1,5 +1,3 @@
-# `closewallet` Command Guide
-
 The `closewallet` command is used to close the currently opened wallet in Mintlayer.
 
 ## Usage
