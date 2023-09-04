@@ -75,6 +75,7 @@ Installing Mintlayer from source allows you to access the latest features and up
 
 NOTES: The `node-daemon` is not particularly verbose. If you wish to see more detailed logs of what the node is doing, you can increase the log level. Use the `RUST_LOG=info` environment variable for this purpose.
 
+NOTES: When building from sources, the most recent version on Git requires Rust 1.72. If you installed Rust via rustup, running `rustup update` is sufficient to address this.
 
 ## Conclusion
 
