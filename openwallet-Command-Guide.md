@@ -1,5 +1,3 @@
-# `openwallet` Command Guide
-
 The `openwallet` command is used to open an existing wallet in Mintlayer.
 
 ## Usage
