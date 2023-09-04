@@ -35,7 +35,6 @@
 - [selectaccount](selectaccount-Command-Guide): Select a wallet account for usage
 - [newaddress](newaddress-Command-Guide): Generate a new unused address
 - [newpublickey](newpublickey-Command-Guide): Generate a new unused public key
-- [getvrfpublickey](getvrfpublickey-Command-Guide): Get VRF public key
 - [submittransaction](submittransaction-Command-Guide): Submits a transaction to mempool and broadcasts if valid
 - [abandontransaction](abandontransaction-Command-Guide): Abandon an unconfirmed transaction
 - [syncwallet](syncwallet-Command-Guide): Sync wallet
@@ -53,6 +52,7 @@
 - [sendfromdelegationtoaddress](sendfromdelegationtoaddress-Command-Guide): Send from delegation to address
 - [createstakepool](createstakepool-Command-Guide): Create a stake pool
 - [decommissionstakepool](decommissionstakepool-Command-Guide): Decommission a stake pool
+- [getvrfpublickey](getvrfpublickey-Command-Guide): Get VRF public key
 
 ## Token and Coins Management
 - [issuenewtoken](issuenewtoken-Command-Guide): Issue a new token
