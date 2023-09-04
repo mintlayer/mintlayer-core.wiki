@@ -1,5 +1,3 @@
-## `purgeseedphrase` Command Guide
-
 The `purgeseedphrase` command is used to delete the seed phrase from the currently loaded wallet in Mintlayer, but only if it has been saved within the wallet.
 
 ## Usage
