@@ -16,8 +16,6 @@ generateblock [TRANSACTIONS]...
 
 Upon successful execution, the command will return details of the generated block.
 
-**Note**: Always ensure that you have the necessary permissions and that the node is in the correct state before generating blocks manually.
-
 ## Options
 
 - `-h, --help`: Displays the help message for the `generateblock` command.
