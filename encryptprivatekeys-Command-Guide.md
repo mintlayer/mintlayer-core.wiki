@@ -1,5 +1,3 @@
-# `encryptprivatekeys` Command Guide
-
 The `encryptprivatekeys` command is used to encrypt the private keys of the currently opened wallet in Mintlayer. The wallet is expected to be unlocked before using this command.
 
 ## Usage
