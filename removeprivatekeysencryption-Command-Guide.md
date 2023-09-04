@@ -1,5 +1,3 @@
-# `removeprivatekeysencryption` Command Guide
-
 The `removeprivatekeysencryption` command is used to remove any existing encryption from the private keys of the currently opened wallet in Mintlayer. The wallet is expected to be unlocked before using this command.
 
 ## Usage
