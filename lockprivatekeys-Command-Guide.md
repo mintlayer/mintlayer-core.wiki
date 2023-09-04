@@ -1,5 +1,3 @@
-# `lockprivatekeys` Command Guide
-
 The `lockprivatekeys` command is used to lock the private keys of the currently opened wallet in Mintlayer, ensuring they are secured and cannot be accessed without the encryption password.
 
 ## Usage
