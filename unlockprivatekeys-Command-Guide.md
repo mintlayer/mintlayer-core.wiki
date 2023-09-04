@@ -1,5 +1,3 @@
-# `unlockprivatekeys` Command Guide
-
 The `unlockprivatekeys` command is used to unlock the encrypted private keys of the currently opened wallet in Mintlayer.
 
 ## Usage
