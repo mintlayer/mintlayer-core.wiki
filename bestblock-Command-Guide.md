@@ -1,5 +1,3 @@
-# `bestblock` Command Guide
-
 The `bestblock` command provides the hash of the most recent or "best" block in the Mintlayer blockchain.
 
 ## Usage
