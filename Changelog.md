@@ -5,6 +5,7 @@
   - Add CLI argument to show locked balance and utxos by @OBorce in [#1123](https://github.com/mintlayer/mintlayer-core/pull/1123)
   - Create command line arguments to set genesis staking keys, VRF keys, and pool Id by @alfiedotwtf in [#1092](https://github.com/mintlayer/mintlayer-core/pull/1092)
   - Create a docker build script by @erubboli in [#1138](https://github.com/mintlayer/mintlayer-core/pull/1138)
+  - New API Server created by @TheQuantumPhysicist.
 - **Wallet**
   - Feature/refactor wallet sync by @OBorce in [#1168](https://github.com/mintlayer/mintlayer-core/pull/1168)
   - Feature/wallet delegation shares by @OBorce in [#1171](https://github.com/mintlayer/mintlayer-core/pull/1171)
