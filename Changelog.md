@@ -1,6 +1,4 @@
-## V. 0.1.2
-
-## What's Changed
+## V. 0.1.2 - What's Changed
 * Update readme to include more informative logging for normal operation by @TheQuantumPhysicist in https://github.com/mintlayer/mintlayer-core/pull/1116
 * Some minor renames by @azarovh in https://github.com/mintlayer/mintlayer-core/pull/1119
 * Remove BannableAddress generic (p2p) by @pavel-kokolemin in https://github.com/mintlayer/mintlayer-core/pull/1117
