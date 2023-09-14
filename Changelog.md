@@ -1,5 +1,4 @@
 ## V0.1.2 What's Changed
-## v0.1.2 Changelog
 
 ### New Features
 - **General**
