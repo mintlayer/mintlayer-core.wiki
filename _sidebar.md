@@ -7,4 +7,5 @@
 * [Wallet CLI Options](Mintlayer-Command-Line-Options)
 * [Staking TML Tokens](Staking-TML-Tokens)
 * [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
+* [API Server](Api-Server)
 * [CHANGELOG](Changelog)
