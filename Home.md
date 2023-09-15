@@ -5,14 +5,14 @@ Welcome to the Mintlayer Project Wiki. This wiki is intended to provide detailed
 ## Table of Contents
 1. [Home](#home)
 2. [Introduction](#introduction)
-3. [Installing Mintlayer](#installing-mintlayer)
-   - [Install from Source](#install-from-source)
-   - [Install from Docker](#install-from-docker)
-   - [Install from Binaries](#install-from-binaries)
-4. [Node Daemon Options](#node-daemon-options)
-5. [Wallet CLI Options](#wallet-cli-options)
-6. [Staking TML Tokens](#staking-tml-tokens)
-7. [CLI Wallet Commands](#cli-wallet-commands)
+3. [Installing Mintlayer](Installing-Mintlayer)
+    * [Install from Source](Install-from-source)
+    * [Install from Docker](Install-from-docker)
+    * [Install from Binaries](Install-from-binaries)
+4. [Node Daemon Options](Node-Daemon-Options-Guide)
+5. [Wallet CLI Options](Mintlayer-Command-Line-Options)
+6. [Staking TML Tokens](Staking-TML-Tokens)
+7. [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
 8. [Security Issues](#security-issues)
 9. [Bug Reporting](#bug-reporting)
 10. [Contributing](#contributing)
@@ -32,49 +32,6 @@ Welcome to the Mintlayer Project Wiki. This wiki is intended to provide detailed
 
 For a more technical introduction to Mintlayer, visit [our docs](https://docs.mintlayer.org/).
 
----
-
-## Installing Mintlayer
-
-*Guidelines and resources for installing Mintlayer.*
-
-### Install from Source
-
-*Step-by-step guide to installing Mintlayer from the source.*
-
-### Install from Docker
-
-*Instructions for installing Mintlayer using Docker.*
-
-### Install from Binaries
-
-*Detailed guide on how to install Mintlayer from binaries.*
-
----
-
-## Node Daemon Options
-
-*An overview of the options available for the node daemon.*
-
----
-
-## Wallet CLI Options
-
-*Explanation of the options and functionalities available in the Wallet CLI.*
-
----
-
-## Staking TML Tokens
-
-*Guidance on how to stake TML tokens.*
-
----
-
-## CLI Wallet Commands
-
-*A comprehensive list of commands for the CLI wallet.*
-
----
 
 ## Security Issues
 
