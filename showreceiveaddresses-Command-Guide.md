@@ -1,5 +1,3 @@
-## `showreceiveaddresses` Command Guide
-
 The `showreceiveaddresses` command allows you to view all the receive addresses along with their usage state in your Mintlayer wallet. It helps you to identify which addresses have been used in transactions that are recorded on the blockchain.
 
 ### Usage
