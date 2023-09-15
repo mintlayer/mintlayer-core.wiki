@@ -34,6 +34,7 @@
 - [createnewaccount](createnewaccount-Command-Guide): Creates a new account
 - [selectaccount](selectaccount-Command-Guide): Select a wallet account for usage
 - [newaddress](newaddress-Command-Guide): Generate a new unused address
+- [showreceiveaddresses](showreceiveaddresses-Command-Guide): Display existing receiving addresses
 - [newpublickey](newpublickey-Command-Guide): Generate a new unused public key
 - [submittransaction](submittransaction-Command-Guide): Submits a transaction to mempool and broadcasts if valid
 - [abandontransaction](abandontransaction-Command-Guide): Abandon an unconfirmed transaction
