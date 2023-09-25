@@ -41,7 +41,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    To switch to the latest one, use:
 
    ```
-   git checkout tags/v0.1.1
+   git checkout tags/v0.1.2
    ```
 
 
