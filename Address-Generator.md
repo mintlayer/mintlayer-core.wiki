@@ -1,5 +1,3 @@
-# Wallet Address Generator Documentation
-
 ## Introduction
 The Wallet Address Generator is a command-line utility for generating addresses for different networks in the Mintlayer blockchain. Users can specify the network, the number of addresses to generate, and provide a mnemonic phrase.
 
