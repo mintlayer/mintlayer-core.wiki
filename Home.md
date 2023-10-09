@@ -23,15 +23,15 @@ Welcome to the Mintlayer Project Wiki. This wiki is designed to guide you step-b
 Follow these detailed guides to install Mintlayer:
    - [Install from Binaries](Install-from-binaries) - easiest option
    - [Install from Docker](Install-from-docker) 
-   - [Install from Source](Install-from-source)
+   - [Install from Source](Install-from-source) - (ADVANCED)
 
-### Use the Mintlayer Node GUI
+### Use the Mintlayer Node GUI - easiest option
 
 The Mintlayer Node GUI is a user-friendly option, especially for those who are not familiar with command-line interfaces. It provides an intuitive graphical interface, simplifying the processes of setting up and managing your node.
 
 We recommend downloading the pre-compiled binary directly from the [Mintlayer website](https://www.mintlayer.org/en/testnet/). This allows for a quick and hassle-free installation, getting you up and running in no time.
 
-### Familiarize with the Mintlayer Command Line Wallet (wallet-cli)
+### Familiarize with the Mintlayer Command Line Wallet (wallet-cli) - (ADVANCED)
 
 The Mintlayer Command Line Wallet, or `wallet-cli`, offers a more hands-on approach for users who are comfortable using terminal commands. It provides a powerful interface for managing your tokens, staking, managing transactions, and more, giving you full control and flexibility over your assets.
 
