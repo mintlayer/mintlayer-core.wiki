@@ -20,7 +20,7 @@ Before downloading, it's essential to choose the correct architecture for your s
 2. Locate the appropriate architecture for your system.
 3. Click on the "Download" link corresponding to your architecture.
 
-## Verifying the Checksum (Recommended Step) 
+## Verifying the Checksum (Optional but recommended) 
 
 Verifying the checksum ensures that the downloaded file is intact, unaltered, and free of corruption or tampering, confirming both its authenticity and integrity for safe and accurate usage.
 
