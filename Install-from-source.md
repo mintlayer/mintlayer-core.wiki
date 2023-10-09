@@ -22,6 +22,15 @@ Installing Mintlayer from source allows you to access the latest features and up
    ```bash
    cd mintlayer-core
    ```
+
+   **Prepare your system (for ubuntu/debian)**
+
+   Ensure some required packages are properly installed in your system:
+
+   ```bash
+   sudo apt install build-essentials libglib2.0-dev libatk1.0-dev
+   ```
+
    **Checkout the latest tag (optional)**
 
    We use tags to mark stable releases. If you prefer to encounter fewer issues, consider checking out the most recent tag. 
