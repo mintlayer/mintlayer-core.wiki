@@ -5,7 +5,7 @@ Welcome to the Mintlayer Project Wiki. This wiki is designed to guide you step-b
 ## What Do You Want to Do?
 - [Learn More About Mintlayer Node](#learn-more-about-mintlayer-node)
 - [Install a Mintlayer Node](#install-a-mintlayer-node)
-- [Use the Mintlayer GUI](#use-the-mintlayer-gui)
+- [Use the Mintlayer GUI](#use-the-mintlayer-node-gui---easiest-option)
 - [Familiarize with the Command Line Wallet](Mintlayer-Wallet-Command-Line)
 - [Learn How to Stake Your Testnet Tokens](Staking-TML-Tokens)
 - [Report a Security Issue](#report-a-security-issue)
