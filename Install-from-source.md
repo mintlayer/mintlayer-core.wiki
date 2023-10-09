@@ -12,7 +12,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    First, clone the Mintlayer repository to your local machine:
 
    ```bash
-   git clone http://git.mintlayer.org/mintlayer/mintlayer-core.git
+   git clone https://github.com/mintlayer/mintlayer-core.git
    ```
 
    **Navigate to the Directory**
