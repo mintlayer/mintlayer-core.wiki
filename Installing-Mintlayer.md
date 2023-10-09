@@ -2,9 +2,9 @@ Mintlayer offers multiple methods for installation and ways to run it. This guid
 
 ## Installation Methods
 
-### 1. [Install from Source](Install-from-source)
+### 1. [Install from Binaries](Install-from-binaries) - easiest way
 ### 2. [Install from Docker](Install-from-docker)
-### 3. [Install from Binaries](Install-from-binaries)
+### 3. [Install from Source](Install-from-source) - (ADVANCED)
 
 ---
 
