@@ -21,9 +21,9 @@ Welcome to the Mintlayer Project Wiki. This wiki is designed to guide you step-b
 ### Install a Mintlayer Node
 
 Follow these detailed guides to install Mintlayer:
+   - [Install from Binaries](Install-from-binaries) - easiest option
+   - [Install from Docker](Install-from-docker) 
    - [Install from Source](Install-from-source)
-   - [Install from Docker](Install-from-docker)
-   - [Install from Binaries](Install-from-binaries)
 
 ### Use the Mintlayer Node GUI
 
