@@ -2,7 +2,7 @@
 
 Binaries for Mintlayer can be downloaded from the following location:
 
-[https://www.mintlayer.org/en/testnet/](https://www.mintlayer.org/en/testnet/)
+[https://www.mintlayer.org/en/download/](https://www.mintlayer.org/en/download/)
 
 ## Choosing the Right Architecture
 
