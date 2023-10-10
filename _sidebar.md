@@ -8,5 +8,6 @@
 * [Staking TML Tokens](Staking-TML-Tokens)
 * [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
 * [Address Generator](Address-Generator)
+* [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
 * [API Server (pre-alpha)](Api-Server)
 * [CHANGELOG](Changelog)
