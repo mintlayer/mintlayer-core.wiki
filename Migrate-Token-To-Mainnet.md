@@ -41,7 +41,7 @@ You can recognize a Mintlayer mainnet address because it starts with `mtc1`, whi
 
 ## Step 2: Burn ERC20 ML Tokens
 
-1. Go to [Mintlayer Token Migration Interface](https://token.mintlayer.org/migration) or interact directly with the smart contract to burn your ERC20 ML tokens.
+1. Go to [Mintlayer Token Migration Interface](https://token.mintlayer.org/migration) or [interact directly](https://gist.github.com/erubboli/919f1864d4c2b3859844107ec46275a1#file-instruction-md) with the smart contract to burn your ERC20 ML tokens.
 2. Specify the destination address (the Mintlayer mainnet address generated in Step 1). In this example, it's "mtc1qyy6ggpq966pxrgdeq3ak2zza3hxrezgpycv6nm0".
 
 ## Step 3: Confirm and Wait
