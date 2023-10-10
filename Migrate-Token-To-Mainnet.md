@@ -34,7 +34,10 @@ This guide will walk you through the process of migrating your ML tokens from th
     - mtc1qyy6ggpq966pxrgdeq3ak2zza3hxrezgpycv6nm0
 ```
 
-    **Important**: Make sure to save your seed phrase in a secure location.
+You can recognize a Mintlayer mainnet address because it starts with `mtc1`, while a Mintlayer testnet address starts with `tml1`.
+
+
+**Important**: Make sure to save your seed phrase in a secure location.
 
 ## Step 2: Burn ERC20 ML Tokens
 
