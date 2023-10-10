@@ -1,3 +1,9 @@
+## V0.1.3 What's Changed
+
+- **General**
+  - Added a tool to generate addresses `wallet-address-generator`. It can be used to generate a seed and a set of addresses for `testnet` or `mainnet`.
+  - General Bugfixes 
+
 ## V0.1.2 What's Changed
 
 ### New Features
