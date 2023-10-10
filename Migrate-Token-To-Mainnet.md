@@ -1,5 +1,3 @@
-# Migrating ML Tokens from Ethereum/ERC20 to Mintlayer
-
 This guide will walk you through the process of migrating your ML tokens from the Ethereum/ERC20 network to the Mintlayer network. Please read each step carefully, as this process is irreversible and out of our control.
 
 ## **Important Disclaimers**
@@ -11,7 +9,7 @@ This guide will walk you through the process of migrating your ML tokens from th
 ## Pre-requisites
 
 1. Access to your ERC20 ML tokens.
-2. `mintlayer-wallet-address-generator` tool installed on your system.
+2. `mintlayer-wallet-address-generator` tool [installed](https://github.com/mintlayer/mintlayer-core/wiki#install-a-mintlayer-node) on your system.
 
 ## Step 1: Generate a Mintlayer Mainnet Wallet Address
 
