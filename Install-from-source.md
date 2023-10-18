@@ -56,14 +56,13 @@ Installing Mintlayer from source allows you to access the latest features and up
 
 2. **Compile the Source**
 
-   Use Cargo to compile the source files:
+   Use Cargo to compile the source files, specify the `node-daemon` and the `wallet-cli` binaries:
 
    ```bash
-   cargo build --release
+   cargo build --bin node-daemon --bin wallet-cli
    ```
 
-   NOTE: By using the `--release` flag, you are building the binaries optimized for production 
-   release. Alternatively, you can omit this flag for a faster build.
+   NOTE: in order to optimize the process for production release you can add the `--release` option.
 
 
 3. **Run Mintlayer Node**
