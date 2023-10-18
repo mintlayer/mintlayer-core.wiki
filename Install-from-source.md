@@ -28,7 +28,7 @@ Installing Mintlayer from source allows you to access the latest features and up
    Ensure some required packages are properly installed in your system:
 
    ```bash
-   sudo apt install build-essentials libglib2.0-dev libatk1.0-dev
+   sudo apt install build-essential libglib2.0-dev libatk1.0-dev
    ```
 
    **Checkout the latest tag (optional)**
