@@ -36,7 +36,7 @@ the initial amount of a pool is called _pledge_, and is immediately removed from
 
     - **`<POOL_ID>`**: The unique ID of your staking pool. Make sure you have this ID handy.
 
-### Example
+#### Example
 
 ```
 Wallet> createstakepool 40000 5 0.01
@@ -51,13 +51,13 @@ Success
 ```
 NOTE: **Remember not to close your wallet or disconnect it from the node**, or you won't be able to generate new blocks.
 
-## Delegating TML Tokens to a Staking Pool
+### 2. Delegating TML Tokens to a Staking Pool
 
 If you're not up for running your own staking pool but still want to earn rewards from staking, delegating your tokens is an excellent choice. The process is trustless, giving you peace of mind knowing you can always retrieve your tokens without the pool manager's consent.
 
 NOTE: You can use delegation to increase your own pool's size or to stake your tokens to someone else's pool.
 
-### Steps to Delegate Your Tokens:
+#### Steps to Delegate Your Tokens:
 
 1. **Create a New Delegation**: Before you can delegate for staking, you need to have a delegation. This step helps in that:
 
@@ -92,7 +92,7 @@ NOTE: You can use delegation to increase your own pool's size or to stake your t
 
     Make sure to provide the necessary parameters, like the destination address.
 
-### Example
+#### Example
 ```
 Wallet> newaddress
 tmt1q80n8emgq9d92dgwahgmg2efuy4krljwv5qkfrjg
