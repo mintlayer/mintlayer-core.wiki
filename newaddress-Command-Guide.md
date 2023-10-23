@@ -27,7 +27,7 @@ By default, you can only generate up to 20 unused addresses consecutively. This 
 
 ### Get the list of addresses in the account
 
-You can get the list of addresses using the command [showreceiveaddresses](newaddress-Command-Guide)
+You can get the list of addresses using the command [showreceiveaddresses](showreceiveaddresses-Command-Guide)
 ## Options
 
 - `-h, --help`: Displays the help message for the `newaddress` command.
