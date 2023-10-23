@@ -25,6 +25,9 @@ Upon execution, the command will return a fresh address that hasn't been used fo
 
 By default, you can only generate up to 20 unused addresses consecutively. This limitation exists because the wallet scans the blockchain to check for balances associated with each address. To maintain efficiency, it only searches for the next 20 addresses on the selected derivation path. If you frequently generate new addresses, ensure you use them in transactions to avoid hitting this limit prematurely.
 
+### Get the list of addresses in the account
+
+You can get the list of addresses using the command [showreceiveaddresses](newaddress-Command-Guide)
 ## Options
 
 - `-h, --help`: Displays the help message for the `newaddress` command.
