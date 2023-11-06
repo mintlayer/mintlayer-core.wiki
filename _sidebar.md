@@ -3,6 +3,7 @@
     * [Install from Source](Install-from-source)
     * [Install from Docker](Install-from-docker)
     * [Install from Binaries](Install-from-binaries)
+* [Upgrade Mintlayer](Upgrade-Mintlayer-Node)
 * [Node Daemon Options](Node-Daemon-Options-Guide)
 * [Wallet CLI Options](Mintlayer-Command-Line-Options)
 * [Staking TML Tokens](Staking-TML-Tokens)
