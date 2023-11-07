@@ -10,9 +10,9 @@ If you initially built your node from source, follow these steps to upgrade:
    Open your terminal and navigate to your Mintlayer node directory. Then execute:
    ```bash
    git fetch --all --tags
-   git checkout tags/<latest_tag> -b <new_branch_name>
+   git checkout tags/<latest_tag>
    ```
-   Replace `<latest_tag>` with the latest release tag and `<new_branch_name>` with a name for the new branch.
+   Replace `<latest_tag>` with the latest release tag and `<new_branch_name>` with a name for the new branch, for example `tags/v0.2.0`.
 
 2. **Rebuild the Node**:
    Once you have checked out the new tag, rebuild your node. Typically, this can be done using a build command like:
