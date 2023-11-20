@@ -92,6 +92,8 @@ NOTE: You can use delegation to increase your own pool's size or to stake your t
 
     Make sure to provide the necessary parameters, like the destination address.
 
+NOTE: Retrieving tokens from a delegation incurs a 7200-block maturity period, which means the tokens are frozen for about 10 days.
+
 #### Example
 ```
 Wallet> newaddress
@@ -133,6 +135,8 @@ Wallet> listpoolids
 Wallet> getbalance locked
 Coins amount: 40000
 ```
+
+NOTE: Decommissioning a pool incurs a 7200-block maturity period, which means the tokens are frozen for about 10 days.
 
 
 ## Wrapping Up
