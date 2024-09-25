@@ -29,7 +29,7 @@ Follow these detailed guides to install Mintlayer:
 
 The Mintlayer Node GUI is a user-friendly option, especially for those who are not familiar with command-line interfaces. It provides an intuitive graphical interface, simplifying the processes of setting up and managing your node.
 
-We recommend downloading the pre-compiled binary directly from the [Mintlayer website](https://www.mintlayer.org/en/testnet/). This allows for a quick and hassle-free installation, getting you up and running in no time.
+We recommend downloading the pre-compiled binary directly from the [Mintlayer website](https://www.mintlayer.org/en/download/). This allows for a quick and hassle-free installation, getting you up and running in no time.
 
 ### Familiarize with the Mintlayer Command Line Wallet (wallet-cli) - (ADVANCED)
 
