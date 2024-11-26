@@ -1,4 +1,4 @@
-Welcome to the upgrade guide for Mintlayer Version 1. This release brings significant improvements, new features, and some breaking changes. Please follow the instructions below to ensure a smooth transition.
+Welcome to the upgrade guide for Mintlayer Version 1.0.0. This release brings significant improvements, new features, and some breaking changes. Please follow the instructions below to ensure a smooth transition.
 
 ---
 
