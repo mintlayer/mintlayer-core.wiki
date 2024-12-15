@@ -4,58 +4,87 @@ This guide will cover how to use Docker to deploy and run the Mintlayer `node-da
 
 You need to have Docker installed on your system. For Docker installation guide, please visit [official Docker documentation](https://docs.docker.com/get-docker/).
 
-## Mintlayer Node-Daemon
+## Mintlayer Deployment Using Docker Compose
 
-First, let's pull the docker image for `node-daemon`:
+Below is a simplified `docker-compose.yml` configuration to deploy the `node-daemon`, `wallet-rpc-daemon`, and `wallet-cli` services:
 
-```bash
-docker pull mintlayer/node-daemon:latest
+```yaml
+x-common-env: &common-env
+  RUST_LOG: "info"
+  ML_USER_ID: "1000"
+  ML_GROUP_ID: "1000"
+
+x-node-env: &node-env
+  ML_MAINNET_NODE_RPC_BIND_ADDRESS: "0.0.0.0:3030"
+  ML_MAINNET_NODE_RPC_USERNAME: "node_rpc_user"
+  ML_MAINNET_NODE_RPC_PASSWORD: "node_rpc_password"
+
+x-wallet-env: &wallet-env
+  ML_MAINNET_WALLET_RPC_DAEMON_NODE_RPC_ADDRESS: "node-daemon:3030"
+  ML_MAINNET_WALLET_RPC_DAEMON_NODE_RPC_USERNAME: "node_rpc_user"
+  ML_MAINNET_WALLET_RPC_DAEMON_NODE_RPC_PASSWORD: "node_rpc_password"
+  ML_MAINNET_WALLET_RPC_DAEMON_RPC_BIND_ADDRESS: "0.0.0.0:3034"
+  ML_MAINNET_WALLET_RPC_DAEMON_RPC_USERNAME: "wallet_rpc_user"
+  ML_MAINNET_WALLET_RPC_DAEMON_RPC_PASSWORD: "wallet_rpc_password"
+
+services:
+  node-daemon:
+    image: "mintlayer/node-daemon:latest"
+    command: "node-daemon mainnet"
+    environment:
+      <<: *common-env
+      <<: *node-env
+    ports:
+      - "3030:3030"
+    volumes:
+      - "./mintlayer-data:/home/mintlayer"
+
+  wallet-rpc-daemon:
+    image: "mintlayer/wallet-rpc-daemon:latest"
+    command: "wallet-rpc-daemon mainnet"
+    depends_on:
+      - "node-daemon"
+    environment:
+      <<: *common-env
+      <<: *wallet-env
+    ports:
+      - "3034:3034"
+    volumes:
+      - "./mintlayer-data:/home/mintlayer"
+
+  wallet-cli:
+    image: "mintlayer/wallet-cli:latest"
+    command: "wallet-cli mainnet"
+    depends_on:
+      - "node-daemon"
+    environment:
+      <<: *x-wallet-env
+    volumes:
+      - "./mintlayer-data:/home/mintlayer"
+    profiles:
+      - "wallet_cli"
 ```
 
-Create a network for the containers to communicate:
+### Running the Services
+
+1. Save the above content as `docker-compose.yml` in your working directory.
+2. Start the services:
+   ```bash
+   docker-compose up -d
+   ```
+
+### Accessing the Wallet-CLI
+
+To enter the Wallet-CLI container and interact with it in an interactive session:
 
 ```bash
-docker network create mintlayer-net
+docker-compose run --rm -it wallet-cli
 ```
 
-To run the `node-daemon` detached and on the testnet network:
+This command will open an interactive shell for the Wallet-CLI inside the container. Once inside, you can execute Wallet-CLI commands interactively to manage your wallet.
 
-```bash
-docker run -d -p 3030:3030 -p 13031:13031 --network=mintlayer-net --name mintlayer_node_daemon --user "$(id -u):$(id -g)" -v ~/.mintlayer:/root/.mintlayer mintlayer/node-daemon:latest node-daemon testnet  --http-rpc-addr 0.0.0.0:3030
-```
+### Notes
 
-The `-v` option is used to mount a local directory (in this case `~/.mintlayer`) as a volume in the Docker container.
-The `--user` option is used to specify the user that will write the `~/.mintlayer` directory. 
-NOTE: this wont work on windows hosts. 
+- Replace the example passwords with secure values before using in production.
+- The `./mintlayer-data` volume will store persistent data for all services. Ensure the directory exists and is writable by Docker.
 
-If you want to display logs you can pass the `-e RUST_LOG=info` argument, such as:
-
-```bash
-docker run -d -p 3030:3030 -p 13031:13031 -e RUST_LOG=info --network=mintlayer-net --name mintlayer_node_daemon --user "$(id -u):$(id -g)" -v ~/.mintlayer:/root/.mintlayer mintlayer/node-daemon:latest node-daemon testnet  --http-rpc-addr 0.0.0.0:3030
-```
-
-## Mintlayer Wallet-CLI
-
-Pull the docker image for `wallet-cli`:
-
-```bash
-docker pull mintlayer/wallet-cli:latest
-```
-
-Before running `wallet-cli`, ensure that the `node-daemon` container is running, as it generates the `.cookie` file required by wallet-cli, then find the IP address of the node:
-
-```bash
-docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' $(docker ps -aqf "name=mintlayer_node_daemon")
-```
-
-this will display the IP address of your node in the `mintlayer-net`
-
-To run `wallet-cli` with the RPC cookie file:
-
-```bash
-docker run -it --network=mintlayer-net -v ~/.mintlayer:/root/.mintlayer mintlayer/wallet-cli:latest wallet-cli --rpc-cookie-file /root/.mintlayer/<NETWORK>/.cookie --rpc-address <IP_ADDRESS>:3030
-```
-
-replace `<NETWORK>` with `mainnet` or `testnet` depending on what network you're running and `<IP_ADDRESS>` with the result of the command above.
-
-This command mounts the same `~/.mintlayer` directory as a volume in the `wallet-cli` container and uses the `--rpc-cookie-file` option to specify the path to the cookie file.
