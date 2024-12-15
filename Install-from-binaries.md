@@ -2,25 +2,41 @@
 
 Binaries for Mintlayer can be downloaded from the following location:
 
-[https://www.mintlayer.org/en/download/](https://www.mintlayer.org/en/download/)
+[https://www.mintlayer.org/download/](https://www.mintlayer.org/download/)
 
 ## Choosing the Right Architecture
 
-Before downloading, it's essential to choose the correct architecture for your system:
+Before downloading, it's essential to choose the correct options for your system. Use the filters on the download page to narrow your selection:
 
-- **Linux aarch64**: For 64-bit ARM Linux systems.
-- **Linux x86_64**: For 64-bit Intel/AMD Linux systems.
-- **Darwin aarch64**: For Apple Silicon (M1 and newer) Mac systems.
-- **Darwin x86_64**: For Intel-based Mac systems.
-- **Windows x86_64**: For 64-bit Windows systems.
+### **Operating System**
+- **Linux**: For Linux-based systems.
+- **Darwin (Mac)**: For macOS systems.
+- **Windows**: For Windows-based systems.
+
+### **Interface**
+- **GUI**: Graphical User Interface for most users.
+- **CLI**: Command Line Interface for developers or advanced users.
+
+### **Architecture**
+- **aarch64**: For 64-bit ARM systems (e.g., ARM-based Linux, Apple M1 and newer).
+- **x86_64**: For 64-bit Intel/AMD systems (e.g., Linux, Windows, Intel-based Mac).
+
+### **Package Type**
+- **TAR.GZ**: Archive format for Linux systems.
+- **DEB**: Debian package for Linux systems.
+- **RPM**: Red Hat package for Linux systems.
+- **DMG**: Disk image format for macOS systems.
+- **ZIP**: Archive format for macOS and Windows systems.
+- **EXE**: Executable format for Windows systems.
 
 ## Downloading the Binaries
 
-1. Navigate to the [testnet page](https://www.mintlayer.org/en/testnet/).
-2. Locate the appropriate architecture for your system.
-3. Click on the "Download" link corresponding to your architecture.
+1. Navigate to the [download page](https://www.mintlayer.org/download/).
+2. Use the filters to select your **Operating System**, **GUI or CLI**, and **Package Type**.
+3. Locate the appropriate architecture and click on the "Download" link.
+4. Copy the SHA256 hash provided for the file to verify integrity.
 
-## Verifying the Checksum (Optional but recommended) 
+## Verifying the Checksum (Optional but recommended)
 
 Verifying the checksum ensures that the downloaded file is intact, unaltered, and free of corruption or tampering, confirming both its authenticity and integrity for safe and accurate usage.
 
@@ -34,7 +50,7 @@ Verifying the checksum ensures that the downloaded file is intact, unaltered, an
    shasum -a 256 [downloaded_file_name]
    ```
 
-4. Compare the output with the provided SHA256 checksum on the testnet page. They should match.
+4. Compare the output with the provided SHA256 checksum displayed on the download page. They should match.
 
 ### On Windows:
 
@@ -46,8 +62,9 @@ Verifying the checksum ensures that the downloaded file is intact, unaltered, an
    Get-FileHash -Algorithm SHA256 [downloaded_file_name]
    ```
 
-4. Compare the output with the provided SHA256 checksum on the testnet page. They should match.
+4. Compare the output with the provided SHA256 checksum displayed on the download page. They should match.
 
 ---
 
 By verifying the checksum, you ensure the integrity and authenticity of the downloaded binary.
+
