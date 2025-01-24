@@ -9,24 +9,26 @@ You need to have Docker installed on your system. For a Docker installation guid
 Below is a simplified `docker-compose.yml` configuration to deploy the `node-daemon` and `wallet-cli` services:
 
 ```yaml
+x-common: &common
+  volumes:
+    - "./mintlayer-data:/home/mintlayer"
+
 x-common-env: &common-env
   ML_USER_ID: "1000"
   ML_GROUP_ID: "1000"
 
 services:
   node-daemon:
+    <<: *common
     image: "mintlayer/node-daemon:latest"
     command: "node-daemon mainnet"
     environment:
       <<: *common-env
       RUST_LOG: "info"
       ML_MAINNET_NODE_RPC_BIND_ADDRESS: "0.0.0.0:3030"
-    ports:
-      - "3030:3030"
-    volumes:
-      - "./mintlayer-data:/home/mintlayer"
 
   wallet-cli:
+    <<: *common
     image: "mintlayer/wallet-cli:latest"
     command: "wallet-cli mainnet"
     depends_on:
@@ -34,8 +36,6 @@ services:
     environment:
       <<: *common-env
       ML_MAINNET_WALLET_NODE_RPC_ADDRESS: node-daemon:3030
-    volumes:
-      - "./mintlayer-data:/home/mintlayer"
     profiles:
       - "wallet_cli"
 ```
@@ -91,24 +91,26 @@ The alternative approach is to manage the wallet via the Wallet RPC Daemon and u
 Below is a `docker-compose.yml` configuration to deploy the `node-daemon`, `wallet-rpc-daemon` and `wallet-cli` services in such a manner:
 
 ```yaml
+x-common: &common
+  volumes:
+    - "./mintlayer-data:/home/mintlayer"
+
 x-common-env: &common-env
   ML_USER_ID: "1000"
   ML_GROUP_ID: "1000"
 
 services:
   node-daemon:
+    <<: *common
     image: "mintlayer/node-daemon:latest"
     command: "node-daemon mainnet"
     environment:
       <<: *common-env
       RUST_LOG: "info"
       ML_MAINNET_NODE_RPC_BIND_ADDRESS: "0.0.0.0:3030"
-    ports:
-      - "3030:3030"
-    volumes:
-      - "./mintlayer-data:/home/mintlayer"
 
   wallet-rpc-daemon:
+    <<: *common
     image: "mintlayer/wallet-rpc-daemon:latest"
     command: "wallet-rpc-daemon mainnet --wallet-file /home/mintlayer/my_wallet"
     depends_on:
@@ -120,12 +122,14 @@ services:
       ML_MAINNET_WALLET_RPC_DAEMON_RPC_BIND_ADDRESS: "0.0.0.0:3034"
       ML_MAINNET_WALLET_RPC_DAEMON_RPC_USERNAME: "wallet_rpc_user"
       ML_MAINNET_WALLET_RPC_DAEMON_RPC_PASSWORD: "wallet_rpc_password"
+    # Note: this port mapping is only needed it you want to access the Wallet RPC Daemon from the host machine,
+    # e.g. to query its status (like in the `curl` example below). If you don't need this, the port mapping will
+    # be redundant and it's better to remove it.
     ports:
       - "3034:3034"
-    volumes:
-      - "./mintlayer-data:/home/mintlayer"
 
   wallet-cli:
+    <<: *common
     image: "mintlayer/wallet-cli:latest"
     command: "wallet-cli"
     depends_on:
@@ -135,8 +139,6 @@ services:
       ML_WALLET_REMOTE_RPC_WALLET_ADDRESS: "wallet-rpc-daemon:3034"
       ML_WALLET_REMOTE_RPC_WALLET_USERNAME: "wallet_rpc_user"
       ML_WALLET_REMOTE_RPC_WALLET_PASSWORD: "wallet_rpc_password"
-    volumes:
-      - "./mintlayer-data:/home/mintlayer"
     profiles:
       - "wallet_cli"
 ```
