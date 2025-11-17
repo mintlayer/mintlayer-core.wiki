@@ -1,5 +1,3 @@
-# Upgrading from v1.0.2 to v1.2.0
-
 In v1.2.0 a hardfork is scheduled on Mainnet, which is expected to happen around January 20-21, 2026
 (block #517700), so it's important to update before that date.
 
