@@ -3,7 +3,7 @@ In v1.2.0 a hardfork is scheduled on Mainnet, which is expected to happen around
 
 ## About the fork
 
-The gist of the fork is described [here](https://github.com/mintlayer/mintlayer-core/blob/add_changelogs/CHANGELOG.md#110---2025-08-21).
+The gist of the fork is described [here](https://github.com/mintlayer/mintlayer-core/blob/add_changelogs/CHANGELOG.md#120---2025-10-27).
 
 (Note: the difference between v1.1.0 and v1.2.0 is only in the fact that the fork was scheduled on Mainnet.)
 
