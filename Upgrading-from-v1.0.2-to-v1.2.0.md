@@ -3,7 +3,7 @@ In v1.2.0 a hardfork is scheduled on Mainnet, which is expected to happen around
 
 ## About the fork
 
-The gist of the fork is described [here](https://github.com/mintlayer/mintlayer-core/blob/add_changelogs/CHANGELOG.md#120---2025-10-27).
+The gist of the fork is described [here](https://github.com/mintlayer/mintlayer-core/blob/master/CHANGELOG.md#120---2025-10-27).
 
 (Note: the difference between v1.1.0 and v1.2.0 is only in the fact that the fork was scheduled on Mainnet.)
 
@@ -29,7 +29,7 @@ fill/conclude an order or decommission a pool, then `additional_info` should be 
 
 E.g. `encode_witness` is one of those functions.
 
-The full changelog for the WASM bindings is [here](https://github.com/mintlayer/mintlayer-core/blob/add_changelogs/wasm-wrappers/CHANGELOG.md#110---2025-08-21).
+The full changelog for the WASM bindings is [here](https://github.com/mintlayer/mintlayer-core/blob/master/wasm-wrappers/CHANGELOG.md#110---2025-08-21).
 
 For more details about the new functions and parameters, build the bindings and look at doc
 comments inside the generated `wasm_wrappers.d.ts`.
@@ -40,7 +40,7 @@ There were a number of changes in the API server, but they all are backward-comp
 (except for one case - the returned info about a `FillOrder` input no longer includes `destination`,
 but this was useless anyway).
 
-The full changelog for the API server can be found [here](https://github.com/mintlayer/mintlayer-core/blob/add_changelogs/api-server/CHANGELOG.md#110---2025-08-21).
+The full changelog for the API server can be found [here](https://github.com/mintlayer/mintlayer-core/blob/master/api-server/CHANGELOG.md#110---2025-08-21).
 
 ## Wallet RPC
 
