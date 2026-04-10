@@ -12,7 +12,9 @@ Commands are grouped by function. Commands marked with *(cold)* are available wi
 - [Staking and Pools](#staking-and-pools)
 - [Delegations](#delegations)
 - [Tokens and NFTs](#tokens-and-nfts)
+- [Orders](#orders)
 - [Transactions](#transactions)
+- [HTLC](#htlc)
 - [Challenge Signing](#challenge-signing)
 - [Node](#node)
 - [REPL and Miscellaneous](#repl-and-miscellaneous)
@@ -136,10 +138,24 @@ A minimum pledge of **40,000 TML** is required to create a staking pool.
 
 ---
 
+## Orders
+
+| Command | Description |
+|---------|-------------|
+| [order-create](order-create-Command-Guide) | Create an order for exchanging one currency for another. |
+| [order-fill](order-fill-Command-Guide) | Fill an order (partially or fully) with the asked currency. |
+| [order-freeze](order-freeze-Command-Guide) | Freeze an order to prevent further fills. |
+| [order-conclude](order-conclude-Command-Guide) | Conclude an order and withdraw accumulated funds. |
+| [order-list-own](order-list-own-Command-Guide) | List orders whose conclude key is owned by the selected account. |
+| [order-list-all-active](order-list-all-active-Command-Guide) | List all active (non-concluded, non-frozen) orders, with optional currency filters. |
+
+---
+
 ## Transactions
 
 | Command | Description |
 |---------|-------------|
+| [utxo-spend](utxo-spend-Command-Guide) | Spend a specific UTXO, moving its funds to a given address. |
 | [transaction-compose](transaction-compose-Command-Guide) | Compose a new transaction from the specified outputs and selected utxos. |
 | [transaction-abandon](transaction-abandon-Command-Guide) | Abandon an unconfirmed transaction in the wallet database, and make the consumed inputs available to be used again. |
 | [transaction-list-pending](transaction-list-pending-Command-Guide) | List the pending transactions that can be abandoned. |
@@ -149,6 +165,16 @@ A minimum pledge of **40,000 TML** is required to create a staking pool.
 | [transaction-get-signed-raw](transaction-get-signed-raw-Command-Guide) | Get a signed transaction from the wallet, if present, as hex encoded raw transaction. |
 | [transaction-create-from-cold-input](transaction-create-from-cold-input-Command-Guide) | Creates a transaction that spends from a specific address, and returns the change to the same address (unless one is specified), without signature. |
 | [transaction-inspect](transaction-inspect-Command-Guide) | Print the summary of a transaction. |
+
+---
+
+## HTLC
+
+| Command | Description |
+|---------|-------------|
+| [htlc-create-transaction](htlc-create-transaction-Command-Guide) | Create a transaction with an HTLC output (without broadcasting). |
+| [htlc-generate-secret](htlc-generate-secret-Command-Guide) | Generate a random HTLC secret. |
+| [htlc-calc-secret-hash](htlc-calc-secret-hash-Command-Guide) | Compute the hash of an HTLC secret. |
 
 ---
 

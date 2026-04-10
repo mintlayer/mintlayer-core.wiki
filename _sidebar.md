@@ -32,5 +32,7 @@
     * [Issuing and Managing a Token](guides_Issuing-and-Managing-a-Token)
     * [Issuing and Managing an NFT](guides_Issuing-and-Managing-an-NFT)
     * [Managing a Multisig Address](guides_Managing-a-Multisig-Address)
+    * [Trading with Orders](guides_Trading-with-Orders)
+    * [Atomic Swap with Bitcoin](guides_Atomic-Swap-with-Bitcoin)
     * [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
 * [CHANGELOG](Changelog)
