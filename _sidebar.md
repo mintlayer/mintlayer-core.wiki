@@ -13,9 +13,14 @@
 * **Wallet CLI**
     * [Wallet CLI Options](Mintlayer-Command-Line-Options)
     * [Wallet CLI Commands](Mintlayer-Wallet-Command-Line)
+* **Wallet RPC**
     * [Wallet RPC Daemon](Wallet-RPC-Daemon)
-* **Staking**
-    * [Managing a Staking Pool](guides_Managing-a-Staking-Pool)
+    * [Overview](wallet_rpc_Overview)
+    * [Wallet Management](wallet_rpc_Wallet-Management)
+    * [Transactions](wallet_rpc_Transactions)
+    * [Staking](wallet_rpc_Staking)
+    * [Tokens](wallet_rpc_Tokens)
+    * [Events](wallet_rpc_Events)
 * **API**
     * [API Web Server](API-Web-Server)
     * [API Blockchain Scanner](API-Blockchain-Scanner)
