@@ -25,5 +25,7 @@
 * **Guides**
     * [Managing a Staking Pool](guides_Managing-a-Staking-Pool)
     * [Issuing and Managing a Token](guides_Issuing-and-Managing-a-Token)
+    * [Issuing and Managing an NFT](guides_Issuing-and-Managing-an-NFT)
+    * [Managing a Multisig Address](guides_Managing-a-Multisig-Address)
     * [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
 * [CHANGELOG](Changelog)
