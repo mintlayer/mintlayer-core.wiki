@@ -15,13 +15,15 @@
     * [Wallet CLI Commands](Mintlayer-Wallet-Command-Line)
     * [Wallet RPC Daemon](Wallet-RPC-Daemon)
 * **Staking**
-    * [Staking TML Tokens](Staking-TML-Tokens)
+    * [Managing a Staking Pool](guides_Managing-a-Staking-Pool)
 * **API**
     * [API Web Server](API-Web-Server)
     * [API Blockchain Scanner](API-Blockchain-Scanner)
 * **Advanced Tools**
     * [DNS Server](DNS-Server)
     * [Chainstate DB Dumper](Chainstate-DB-Dumper)
-* **Token Migration**
+* **Guides**
+    * [Managing a Staking Pool](guides_Managing-a-Staking-Pool)
+    * [Issuing and Managing a Token](guides_Issuing-and-Managing-a-Token)
     * [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
 * [CHANGELOG](Changelog)
