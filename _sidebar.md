@@ -4,11 +4,24 @@
     * [Install from Docker](Install-from-docker)
     * [Install from Binaries](Install-from-binaries)
 * [Upgrade Mintlayer](Upgrade-Mintlayer-Node)
-* [Node Daemon Options](Node-Daemon-Options-Guide)
-* [Wallet CLI Options](Mintlayer-Command-Line-Options)
-* [Staking TML Tokens](Staking-TML-Tokens)
-* [CLI Wallet Commands](Mintlayer-Wallet-Command-Line)
-* [Address Generator](Address-Generator)
-* [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
-* [API Server (pre-alpha)](Api-Server)
+* **Node**
+    * [Node Daemon Options](Node-Daemon-Options-Guide)
+    * [Firewall Configuration](Firewall-Configuration)
+* **Addresses**
+    * [Address Format](Address-Format)
+    * [Address Generator](Address-Generator)
+* **Wallet CLI**
+    * [Wallet CLI Options](Mintlayer-Command-Line-Options)
+    * [Wallet CLI Commands](Mintlayer-Wallet-Command-Line)
+    * [Wallet RPC Daemon](Wallet-RPC-Daemon)
+* **Staking**
+    * [Staking TML Tokens](Staking-TML-Tokens)
+* **API**
+    * [API Web Server](API-Web-Server)
+    * [API Blockchain Scanner](API-Blockchain-Scanner)
+* **Advanced Tools**
+    * [DNS Server](DNS-Server)
+    * [Chainstate DB Dumper](Chainstate-DB-Dumper)
+* **Token Migration**
+    * [Migrate your ERC20 Token to Mainnet](Migrate-Token-To-Mainnet)
 * [CHANGELOG](Changelog)

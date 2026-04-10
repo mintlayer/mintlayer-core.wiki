@@ -1,56 +1,36 @@
-Upgrading your Mintlayer node is essential for maintaining network security, performance, and accessing new features. Below are the methods for upgrading your node, depending on your initial installation method.
+Upgrading your Mintlayer node is straightforward. The node handles any necessary data migrations (such as wallet file upgrades) automatically on first launch.
 
-## 1. Upgrading from Source
+**Always back up your wallet file before upgrading.**
 
-If you initially built your node from source, follow these steps to upgrade:
+## Upgrading from Binaries (recommended)
 
-### Steps:
+1. Stop the running node and wallet.
+2. Download the new binaries from [mintlayer.org/download](https://www.mintlayer.org/download/).
+   Use the filters to select your operating system, architecture, and package type (ZIP, DEB, RPM, DMG, EXE, TAR.GZ).
+3. Replace the old binaries with the new ones.
+4. Start the node again.
 
-1. **Update Your Git Repository**:
-   Open your terminal and navigate to your Mintlayer node directory. Then execute:
-   ```bash
-   git fetch --all --tags
-   git checkout tags/<latest_tag>
-   ```
-   Replace `<latest_tag>` with the latest release tag and `<new_branch_name>` with a name for the new branch, for example `tags/v0.2.0`.
+The node will automatically apply any required upgrades to its data on startup.
 
-2. **Rebuild the Node**:
-   Once you have checked out the new tag, rebuild your node. Typically, this can be done using a build command like:
-   ```bash
-   cargo build --releasecargo build --bin node-daemon --bin wallet-cli
-   ```
-   Make sure both the node and the wallet components are updated accordingly.
+## Upgrading from Source
 
-## 2. Upgrading from Binaries
+```bash
+git fetch --all --tags
+git checkout tags/<latest_tag>
+cargo build --release --bin node-daemon --bin wallet-cli
+```
 
-For those who installed Mintlayer using pre-compiled binaries:
+Replace `<latest_tag>` with the desired release tag (e.g. `v1.3.0`).
 
-### Steps:
+## Upgrading with Docker
 
-1. **Remove Old Binaries**:
-   Delete the old binary files from your system.
+```bash
+docker pull mintlayer/mintlayer-core:latest
+docker stop <your_container_name>
+docker rm <your_container_name>
+docker run --name <your_container_name> -d mintlayer/mintlayer-core:latest
+```
 
-2. **Download the New Binaries**:
-   Visit the [Mintlayer Downloads page](https://www.mintlayer.org/en/download/) and download the latest version of the binaries.
+## Need Help?
 
-## 3. Upgrading with Docker
-
-If you're using Docker, you can force an update to the latest image tagged as 'latest':
-
-### Steps:
-
-1. **Pull the Latest Docker Image**:
-   ```bash
-   docker pull mintlayer/mintlayer-core:latest
-   ```
-
-2. **Restart the Container**:
-   Stop your current Mintlayer container, and start a new one using the latest image:
-   ```bash
-   docker stop <your_container_name>
-   docker rm <your_container_name>
-   docker run --name <your_container_name> -d mintlayer/mintlayer-core:latest
-   ```
-   Replace `<your_container_name>` with the name of your Docker container.
-
-Remember to back up your wallet and data before proceeding with the upgrade. If you encounter any issues, please consult the [Mintlayer documentation](https://github.com/mintlayer/mintlayer-core/wiki) or reach out to the support team for assistance.
+If you run into issues, consult the [Mintlayer documentation](https://docs.mintlayer.org/) or open an [issue](https://github.com/mintlayer/mintlayer-core/issues/new).
